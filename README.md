@@ -1,28 +1,22 @@
 # Dr. Josh C. Simmons
 
-`NARRATIOESTIMPERIUM`
+*Years early. On the record.*
 
-Building AI systems and influence architecture at scale.
+Writer and diagnostician. Essays on taste, technology, and the repricing of creative labor.
 
-## What I Do
+In 2019 I argued in a PhD dissertation at UC Irvine that the master medium was dissolving and that judgment would outlast craft. The labor market took seven years to catch up. The writing is the record of that dissolution in progress.
 
-**Founder @ [Meridian Strategic Systems](https://meridianstrategicsystems.com/)** — Running experiments in cognitive systems, behavioral modeling, and automated influence generation.
+## Where to find me
 
-**Previously:** Director of Engineering @ American Express, Senior Engineering Manager @ Anduril Industries, Senior Engineer @ Shopify
+- **Writing:** [drj.dev](https://drj.dev)
+- **Filed:** dated predictions with sources at [drj.dev/filed](https://drj.dev/filed)
+- **Video:** [@drjoshcsimmons on YouTube](https://youtube.com/@drjoshcsimmons)
+- **Book:** *Ex Nihilo*, a field manual for starting over, [on Amazon](https://www.amazon.com/dp/B0FP9F4BLL)
 
-## Notable Work
+## Work
 
-- **Autism Simulator** — 100K+ participants in <24hrs
-- **AI/ML Production Systems** — NLP pipelines, memetic propagation, psychological modeling
-- **Electronic Warfare HMI** — Led team at Anduril Industries
-- **Ph.D. UC Irvine** — Applied CS, data viz, VR
+**Founder, [Meridian Strategic Systems](https://meridianstrategicsystems.com/).** Cognitive systems, behavioral modeling, narrative infrastructure.
 
-## Want to Work Together?
+## Previously
 
-Read my writing: **[blog.drjoshcsimmons.com](https://blog.drjoshcsimmons.com)**
-
-Hire me for consulting: **[Book a call](https://blog.drjoshcsimmons.com)**
-
----
-
-*Building the future of human-machine teaming.*
+Director of Engineering, American Express · Sr. Engineering Manager, Anduril Industries · Sr. Engineer, Shopify · PhD, University of California, Irvine
