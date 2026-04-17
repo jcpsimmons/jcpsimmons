@@ -8,8 +8,8 @@ In 2019 I argued in a PhD dissertation at UC Irvine that the master medium was d
 
 ## Where to find me
 
-- **Writing:** [drj.dev](https://drj.dev)
-- **Filed:** dated predictions with sources at [drj.dev/filed](https://drj.dev/filed)
+- **Writing:** [drjoshcsimmons.com](https://drjoshcsimmons.com)
+- **Filed:** dated predictions with sources at [drjoshcsimmons.com/filed](https://drjoshcsimmons.com/filed)
 - **Video:** [@drjoshcsimmons on YouTube](https://youtube.com/@drjoshcsimmons)
 - **Book:** *Ex Nihilo*, a field manual for starting over, [on Amazon](https://www.amazon.com/dp/B0FP9F4BLL)
 
