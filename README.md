@@ -4,18 +4,23 @@
 
 Writer and diagnostician. Essays on taste, technology, and the repricing of creative labor.
 
-In 2019 I argued in a PhD dissertation at UC Irvine that the master medium was dissolving and that judgment would outlast craft. The labor market took seven years to catch up. The writing is the record of that dissolution in progress.
+My PhD dissertation at UC Irvine argued that generative systems would collapse the cost of execution across media, shifting the bottleneck from craft to judgment. The labor market took seven years to catch up. The writing is the record of that shift in progress.
 
 ## Where to find me
 
 - **Writing:** [drjoshcsimmons.com](https://drjoshcsimmons.com)
 - **Filed:** dated predictions with sources at [drjoshcsimmons.com/filed](https://drjoshcsimmons.com/filed)
 - **Video:** [@drjoshcsimmons on YouTube](https://youtube.com/@drjoshcsimmons)
-- **Book:** *Ex Nihilo*, a field manual for starting over, [on Amazon](https://www.amazon.com/dp/B0FP9F4BLL)
 
 ## Work
 
-**Founder, [Meridian Strategic Systems](https://meridianstrategicsystems.com/).** Cognitive systems, behavioral modeling, narrative infrastructure.
+**Founder, [Plausible Deniability Labs](https://deniabilitylabs.com).** Independent AI security research: weight-level backdoors, refusal mechanics, mechanistic interpretability.
+
+## Security research
+
+- [Lazarus-in-the-Loop: Depth-gated dormant-neuron backdoors in shared-weight looped transformers](https://doi.org/10.5281/zenodo.24601823) (2026)
+- [Architectural self-repair vs. late-pass collapse: How looped transformers guard refusal](https://doi.org/10.5281/zenodo.24601720) (2026)
+- [Persona Neurons: Single-neuron steering of personality in a 27B language model](https://doi.org/10.5281/zenodo.24428116) (2026)
 
 ## Previously
 
