@@ -8,13 +8,23 @@ My PhD dissertation at UC Irvine argued that generative systems would collapse t
 
 ## Where to find me
 
-- **Writing:** [drjoshcsimmons.com](https://drjoshcsimmons.com)
-- **Filed:** dated predictions with sources at [drjoshcsimmons.com/filed](https://drjoshcsimmons.com/filed)
+- **Writing:** [drjoshcsimmons.com](https://drjoshcsimmons.com?ref=gh-profile)
+- **Filed:** dated predictions with sources at [drjoshcsimmons.com/filed](https://drjoshcsimmons.com/filed?ref=gh-profile)
 - **Video:** [@drjoshcsimmons on YouTube](https://youtube.com/@drjoshcsimmons)
+- **X:** [@drjoshcsimmons](https://x.com/drjoshcsimmons)
 
 ## Work
 
-**Founder, [Plausible Deniability Labs](https://deniabilitylabs.com).** Independent AI security research: weight-level backdoors, refusal mechanics, mechanistic interpretability.
+**Founder, [Plausible Deniability Labs](https://pdl.wtf?ref=gh-profile).** Independent AI security research: weight-level backdoors, refusal mechanics, mechanistic interpretability.
+
+## Labs and open-source tools
+
+- **[BasedBench](https://basedbench.pdl.wtf?ref=gh-profile):** Benchmark measuring how far you can push frontier and open-weight models.
+- **[meshmog](https://meshmog.pdl.wtf?ref=gh-profile):** Split one Mixture-of-Experts model across your own GPUs over key-bound mTLS.
+- **[panemog](https://panemog.pdl.wtf?ref=gh-profile):** Run Claude Code, Codex, and agy in a 3x2 Zellij grid with live task titles and wait flashes.
+- **[skrrt](https://skrrt.pdl.wtf?ref=gh-profile):** Find the single neuron that steers a language model into a persona.
+- **[Inkling Halo](https://pdl.wtf/halo?ref=gh-profile):** AppSec LoRA observatory: 0% frozen thinking loops to 59.5% patched in 8 minutes on 1x B200.
+- **[Showreel 95](https://showreel95.com?ref=gh-profile):** Native macOS screen recorder and editor with a Windows 95 desktop shell.
 
 ## Security research
 
@@ -24,4 +34,4 @@ My PhD dissertation at UC Irvine argued that generative systems would collapse t
 
 ## Previously
 
-Director of Engineering, American Express · Sr. Engineering Manager, Anduril Industries · Sr. Engineer, Shopify · PhD, University of California, Irvine
+Director of Engineering, American Express | Sr. Engineering Manager, Anduril Industries | Sr. Engineer, Shopify | PhD, University of California, Irvine
